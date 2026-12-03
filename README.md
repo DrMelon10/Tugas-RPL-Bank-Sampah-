@@ -1,6 +1,6 @@
 # ♻️ SIKLUS
 
-![Status](https://img.shields.io/badge/status-[in%20development%20/%20selesai]-green)
+![Status](https://img.shields.io/badge/status-[in%20development%20]-green)
 ![License](https://img.shields.io/badge/license-Educational-blue)
 
 ---
