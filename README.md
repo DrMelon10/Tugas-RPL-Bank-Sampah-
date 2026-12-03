@@ -51,15 +51,9 @@ Tugas-RPL-Bank-Sampah-/
 
 ---
 
-## 🚀 Cara Instalasi dan Menjalankan
+Link dan Akun uji coba :
 
-### Langkah-langkah
-
-```bash
-
-```
-
-Akun uji coba :
+https://siklussampah.site.je/login
 
 | Role | Username | Password |
 |------|----------|----------|
