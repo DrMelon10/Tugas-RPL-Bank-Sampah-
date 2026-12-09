@@ -13,12 +13,7 @@ Siklus adalah aplikasi web yang dibuat untuk membantu pengelolaan bank sampah, m
 
 ## ✨ Fitur Utama
 
-- [ ] Autentikasi pengguna (login/logout)
-- [ ] Manajemen data nasabah
-- [ ] Manajemen jenis dan harga sampah
-- [ ] Pencatatan transaksi setoran sampah
-- [ ] Perhitungan saldo nasabah
-- [ ] Laporan transaksi
+<img src="docs/fitur-utama.svg" alt="Fitur Utama" width="560">
 
 ---
 
