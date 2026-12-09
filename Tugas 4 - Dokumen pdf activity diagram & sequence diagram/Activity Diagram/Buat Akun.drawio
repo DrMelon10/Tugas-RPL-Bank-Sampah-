@@ -1,0 +1,99 @@
+<mxfile host="Electron" agent="Gemini">
+  <diagram id="activity-buat-akun" name="Activity Diagram Buat Akun">
+    <mxGraphModel dx="1108" dy="673" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="940" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title_main" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=14;fontColor=#000000;" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Activity Diagram - Buat Akun&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="270" x="335" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_pengguna" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=36;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=13;fontColor=#000000;" value="Pengguna" vertex="1">
+          <mxGeometry height="840" width="340" x="40" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="init_node" parent="lane_pengguna" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="155" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="act_open" parent="lane_pengguna" style="rounded=1;whiteSpace=wrap;html=1;arcSize=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Membuka halaman&lt;br&gt;buat akun baru" vertex="1">
+          <mxGeometry height="58" width="240" x="50" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="act_input" parent="lane_pengguna" style="rounded=1;whiteSpace=wrap;html=1;arcSize=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=11;" value="Mengisi nama lengkap, username,&lt;br&gt;nomor telepon, password,&lt;br&gt;dan konfirmasi password" vertex="1">
+          <mxGeometry height="76" width="250" x="45" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="act_click" parent="lane_pengguna" style="rounded=1;whiteSpace=wrap;html=1;arcSize=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Menekan tombol&lt;br&gt;Buat akun" vertex="1">
+          <mxGeometry height="58" width="240" x="50" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_sistem" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=36;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=13;fontColor=#000000;" value="Sistem" vertex="1">
+          <mxGeometry height="840" width="500" x="380" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="act_form" parent="lane_sistem" style="rounded=1;whiteSpace=wrap;html=1;arcSize=26;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=11;" value="Menampilkan form buat akun&lt;br&gt;(nama lengkap, username,&lt;br&gt;nomor telepon, password,&lt;br&gt;konfirmasi password, tombol Buat akun)" vertex="1">
+          <mxGeometry height="94" width="260" x="120" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="act_validate" parent="lane_sistem" style="rounded=1;whiteSpace=wrap;html=1;arcSize=26;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=11;" value="Memvalidasi data input&lt;br&gt;(kelengkapan, username unik,&lt;br&gt;password min. 8 karakter,&lt;br&gt;dan konfirmasi cocok)" vertex="1">
+          <mxGeometry height="84" width="260" x="35" y="392" as="geometry" />
+        </mxCell>
+        <mxCell id="dec_valid" parent="lane_sistem" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;" value="Valid?" vertex="1">
+          <mxGeometry height="70" width="100" x="115" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="act_error" parent="lane_sistem" style="rounded=1;whiteSpace=wrap;html=1;arcSize=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Menampilkan pesan&lt;br&gt;kesalahan validasi" vertex="1">
+          <mxGeometry height="56" width="180" x="295" y="522" as="geometry" />
+        </mxCell>
+        <mxCell id="act_save" parent="lane_sistem" style="rounded=1;whiteSpace=wrap;html=1;arcSize=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Menyimpan data akun&lt;br&gt;baru ke database" vertex="1">
+          <mxGeometry height="58" width="240" x="45" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="act_redirect" parent="lane_sistem" style="rounded=1;whiteSpace=wrap;html=1;arcSize=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Mengarahkan ke&lt;br&gt;halaman login" vertex="1">
+          <mxGeometry height="54" width="240" x="45" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="final_node" parent="lane_sistem" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="150" y="795" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="init_node" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;" target="act_open">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="act_open" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="act_form">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="act_form" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="act_input">
+          <mxGeometry relative="1" x="0.0405" as="geometry">
+            <Array as="points">
+              <mxPoint x="640" y="286" />
+              <mxPoint x="640" y="326" />
+              <mxPoint x="210" y="326" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="act_input" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="act_click">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="act_click" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="act_validate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="act_validate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dec_valid">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="dec_valid" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;fontColor=#000000;fontSize=11;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=#ffffff;" target="act_error" value="Tidak">
+          <mxGeometry relative="1" y="12" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="act_error" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="act_input">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="765" y="403" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="dec_valid" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;fontColor=#000000;fontSize=11;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=#ffffff;" target="act_save" value="Ya">
+          <mxGeometry relative="1" x="-0.1" y="18" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="act_save" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="act_redirect">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="act_redirect" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="final_node">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
