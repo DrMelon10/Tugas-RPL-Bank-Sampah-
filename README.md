@@ -60,7 +60,7 @@ https://siklussampah.site.je/login
 
 ## 👥 Anggota Kelompok
 
-| No | Nama | NIM |
+| No | Nama | NPM |
 |----|------|-----|
 | 1 | Dede Rochman | 202343501466 |
 | 2 | Muhammad Adithya Madlias | 202343501521 |
