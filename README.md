@@ -34,18 +34,6 @@ Siklus adalah aplikasi web yang dibuat untuk membantu pengelolaan bank sampah, m
 
 ---
 
-## 📂 Struktur Proyek
-
-```
-Tugas-RPL-Bank-Sampah-/
-├── 
-├── 
-├── 
-└── README.md
-```
-
----
-
 Link dan Akun uji coba :
 
 https://siklussampah.site.je/login
