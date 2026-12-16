@@ -48,11 +48,11 @@ https://siklussampah.site.je/login
 
 ## 👥 Anggota Kelompok
 
-| No | Nama | NPM |
-|----|------|-----|
-| 1 | Dede Rochman | 202343501466 |
-| 2 | Muhammad Adithya Madlias | 202343501521 |
-| 3 | Renaldy Fauzan | 202343501524 |
+| No | Nama | NPM | Kelas |
+|----|------|-----|---|
+| 1 | Dede Rochman | 202343501466 | R7S |
+| 2 | Muhammad Adithya Madlias | 202343501521 | R7S |
+| 3 | Renaldy Fauzan | 202343501524 | R7S |
 
 ---
 
