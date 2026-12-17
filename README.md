@@ -46,7 +46,7 @@ https://siklussampah.site.je/login
 
 ---
 
-## 👥 Anggota Kelompok
+## 👥 Anggota Kelompok 2
 
 | No | Nama | NPM | Kelas |
 |----|------|-----|---|
